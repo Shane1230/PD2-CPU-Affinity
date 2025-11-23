@@ -1,0 +1,21 @@
+{
+	"name" : "PD2 CPU Affinity",
+	"description" : "PowerShell to Set CPU Affinity (CPU 0, 1, 2, 3) for Win11 24H2 freezing",
+	"author" : "Shane",
+	"Contact" : "https://steamcommunity.com/id/Shane1230/",
+	"version" : "1.0",
+	"hooks": [
+		{
+			"hook_id" : "lib/setups/setup",
+			"script_path" : "setup.lua"
+		}
+	],
+	"updates": [
+        		{
+			"identifier": "cpu_affinity",
+			"host": {
+			"meta": "https://raw.githubusercontent.com/Shane1230/autoupdate/main/CPU_Affinity"
+	 		}
+		}
+	]
+}
